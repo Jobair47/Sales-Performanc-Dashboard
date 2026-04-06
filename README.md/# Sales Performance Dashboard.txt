@@ -1,0 +1,26 @@
+# Sales Performance Dashboard
+
+## Objective
+Analyse 50,000+ rows of retail sales data to identify revenue trends,
+seasonal patterns, and underperforming product categories.
+
+## Tools Used
+- Python (Pandas, Matplotlib, Seaborn)
+- SQL
+- Power BI
+- Microsoft Excel
+
+## Key Findings
+- Top 3 product categories contribute 60% of total sales
+- Technology category generates the highest revenue
+- Q4 consistently shows the highest monthly sales peak
+
+## Project Structure
+- `data/` — Raw and cleaned datasets
+- `notebooks/` — Jupyter notebook with full analysis
+- `dashboard/` — Charts and Power BI screenshots
+
+## Charts
+![Sales by Category](dashboard/sales_by_category.png)
+![Monthly Trend](dashboard/monthly_trend.png)
+![Profit vs Sales](dashboard/profit_vs_sales.png)
